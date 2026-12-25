@@ -4,7 +4,12 @@
 
 Security reports are welcome for all public InnoNestX repositories, including:
 
-- [docker-hub-pull-counter](https://github.com/InnoNestX/docker-hub-pull-counter)
+- [Relay](https://github.com/InnoNestX/Relay)
+- [NestGate](https://github.com/InnoNestX/NestGate)
+- [BoostPlugins](https://github.com/InnoNestX/BoostPlugins)
+- [lookout](https://github.com/InnoNestX/lookout)
+- [Custom-Mail](https://github.com/InnoNestX/Custom-Mail)
+- [open-stats-gateway](https://github.com/InnoNestX/open-stats-gateway)
 - [GlobalPulse](https://github.com/InnoNestX/GlobalPulse)
 - [trading-assistant](https://github.com/InnoNestX/trading-assistant)
 - [testcase-generator](https://github.com/InnoNestX/testcase-generator)

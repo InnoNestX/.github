@@ -8,7 +8,12 @@ body:
     attributes:
       label: Project
       options:
-        - docker-hub-pull-counter
+        - Relay
+        - NestGate
+        - BoostPlugins
+        - lookout
+        - Custom-Mail
+        - open-stats-gateway
         - GlobalPulse
         - trading-assistant
         - testcase-generator

@@ -5,7 +5,7 @@
 | Need | Where |
 |------|--------|
 | Bug in a specific project | That repository’s **Issues** |
-| Feature idea / Q&A | That repository’s **Discussions**, or [org Discussions](https://github.com/InnoNestX/.github/discussions) |
+| Feature idea / Q&A | That repository’s **Discussions** (where enabled), or [org Discussions](https://github.com/InnoNestX/.github/discussions) |
 | Security vulnerability | See [SECURITY.md](SECURITY.md) — email only |
 | Org / profile questions | [InnoNestX/.github Discussions](https://github.com/InnoNestX/.github/discussions) |
 

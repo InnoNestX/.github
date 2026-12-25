@@ -18,24 +18,26 @@
 
 ## About
 
-**InnoNestX** builds open-source tools that stay useful in production — APIs and dashboards for developers, market briefing bots you can self-host, private web mail consoles, trading helpers, and QA automation.
+**InnoNestX** builds open-source tools that stay useful in production — multi-agent AI workflows, private AI on your own hardware, production inspection and QA automation, APIs and dashboards for developers, self-hosted market briefings, private web mail, and trading helpers.
 
 We care about:
 
 - **Practical first** — solve real problems, not chase trends
 - **Clear UX** — tools should be easy to run, configure, and trust
-- **Open collaboration** — MIT-licensed, contribution-friendly
+- **Open collaboration** — permissive licenses, contribution-friendly
 - **Ship continuously** — docs, demos, and release discipline
 
 ### What we build
 
 | Area | Examples |
 |------|----------|
-| Developer tools | Docker Hub stats API, badges, embed cards |
+| AI agents & workflows | Relay — skills, MCP server and scoring gate for multi-agent dev + test |
+| Local AI | NestGate (private ChatGPT on a Mac), BoostPlugins (inference-time boosts for any LLM) |
+| Quality & monitoring | Lookout — scheduled inspection, i18n and API checks; Test Case Generator — test cases from PRDs |
+| Developer tools | Open Stats Gateway — Docker Hub stats API, badges, embed cards |
 | Communications | Custom Mail — web compose UI on Cloudflare Workers + Brevo |
 | Market intelligence | Scheduled briefings on Cloudflare Workers (GlobalPulse) |
 | Trading support | Technical analysis & risk helpers for OpenClaw |
-| QA tooling | Multimodal test-case generation from PRDs |
 
 ---
 
@@ -43,9 +45,13 @@ We care about:
 
 | Project | What it does | Links |
 |---------|--------------|-------|
-| **[Custom Mail](https://github.com/InnoNestX/Custom-Mail)** | Private web mail console on Cloudflare Workers. Markdown compose, attachments, preview, send history — outbound via Brevo | Live: https://mail.xuxuclassmate.com · Docs: https://innonestx.github.io/Custom-Mail/ · [Repo](https://github.com/InnoNestX/Custom-Mail) |
-| **[Docker Hub Pull Counter](https://github.com/InnoNestX/docker-hub-pull-counter)** | REST API gateway for Docker Hub: user pull totals, SVG stats cards, Shields badges, user compare, pull history, OpenAPI docs, live API console | [Demo](https://docker-hub-pull-counter.vercel.app) · [Docs](https://docker-hub-pull-counter.vercel.app/docs.html) · [Repo](https://github.com/InnoNestX/docker-hub-pull-counter) |
-| **[GlobalPulse](https://github.com/InnoNestX/GlobalPulse)** | Self-hosted market briefing bot on Cloudflare Workers. A-share / US stock / crypto / hotspot digests → Feishu, WeChat, Telegram, Email (plus Discord / Slack) | [Docs](https://innonestx.github.io/GlobalPulse/) · [中文](https://innonestx.github.io/GlobalPulse/zh/) · [Repo](https://github.com/InnoNestX/GlobalPulse) |
+| **[Relay](https://github.com/InnoNestX/Relay)** | Model-agnostic workflow for running a team of AI assistants across development and testing: 25 bilingual skills, an MCP server and CLI, and a scoring gate every delivery must pass. Claude Code, Cursor, ChatGPT, Gemini, Docker, ClawHub | [Docs](https://innonestx.github.io/Relay/) · [Docker](https://hub.docker.com/r/xuxuclassmate/relay) · [Repo](https://github.com/InnoNestX/Relay) |
+| **[NestGate](https://github.com/InnoNestX/NestGate)** | Private ChatGPT on your own Mac: LM Studio + Open WebUI, with optional remote access through Cloudflare Tunnel. One command line, no Docker | [Docs](https://github.com/InnoNestX/NestGate#readme) · [Repo](https://github.com/InnoNestX/NestGate) |
+| **[BoostPlugins](https://github.com/InnoNestX/BoostPlugins)** | Inference-time plugins that help small models with math, code and instruction-following. Works with any OpenAI-compatible LLM, no fine-tuning, pure Python standard library | [Docs](https://github.com/InnoNestX/BoostPlugins#readme) · [Repo](https://github.com/InnoNestX/BoostPlugins) |
+| **[Lookout](https://github.com/InnoNestX/lookout)** | Scheduled production inspection, i18n audit and API checks on Playwright. Self-contained reports, plus alerts to Telegram, Slack and Lark | [Demo](https://demo-website-1ku.pages.dev) · [Docs](https://github.com/InnoNestX/lookout#readme) · [Repo](https://github.com/InnoNestX/lookout) |
+| **[Custom Mail](https://github.com/InnoNestX/Custom-Mail)** | Private web mail console on Cloudflare Workers. Markdown compose, attachments, preview, send history — outbound via Brevo | [Demo](https://mail.xuxuclassmate.com) · [Docs](https://innonestx.github.io/Custom-Mail/) · [Repo](https://github.com/InnoNestX/Custom-Mail) |
+| **[Open Stats Gateway](https://github.com/InnoNestX/open-stats-gateway)** | REST API gateway for Docker Hub (formerly Docker Hub Pull Counter): user pull totals, SVG stats cards, Shields badges, user compare, pull history, OpenAPI docs, live API console | [Demo](https://open.xuxuclassmate.com) · [Docs](https://open.xuxuclassmate.com/docs.html) · [Repo](https://github.com/InnoNestX/open-stats-gateway) |
+| **[GlobalPulse](https://github.com/InnoNestX/GlobalPulse)** | Self-hosted market briefing bot on Cloudflare Workers. A-share / US stock / crypto / hotspot digests → Feishu, WeChat, Telegram, Email (plus Discord / Slack) | [Docs](https://innonestx.github.io/GlobalPulse/) · [Repo](https://github.com/InnoNestX/GlobalPulse) |
 | **[Trading Assistant](https://github.com/InnoNestX/trading-assistant)** | OpenClaw trading decision helper: support/resistance, multi-indicator signals, position sizing, stop-loss / take-profit, risk monitoring | [Docs](https://innonestx.github.io/trading-assistant/) · [Repo](https://github.com/InnoNestX/trading-assistant) |
 | **[Test Case Generator](https://github.com/InnoNestX/testcase-generator)** | Turn PRDs and multimodal inputs (PDF, Word, images, video) into structured test cases. Export Excel, Markdown, XMind. Docker / npm / OpenClaw | [Docs](https://innonestx.github.io/testcase-generator/) · [Repo](https://github.com/InnoNestX/testcase-generator) |
 
@@ -79,7 +85,7 @@ If these projects help you:
 
 ## License
 
-Unless a repository says otherwise, InnoNestX projects are released under the [MIT License](https://github.com/InnoNestX/.github/blob/main/LICENSE).
+Unless a repository says otherwise, InnoNestX projects are released under the [MIT License](https://github.com/InnoNestX/.github/blob/main/LICENSE). NestGate and BoostPlugins use Apache-2.0.
 
 <p align="center">
   <sub>
