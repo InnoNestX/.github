@@ -8,7 +8,7 @@ Thanks for helping improve InnoNestX projects.
 |-------|--------|
 | Bug / feature for one project | That project's Issues & Pull Requests |
 | Docs / demo / API feedback | That project's Issues or Discussions |
-| Org profile, funding, cross-project ideas | [InnoNestX/.github](https://github.com/InnoNestX/.github) Discussions or PRs |
+| Org profile, cross-project ideas | [InnoNestX/.github](https://github.com/InnoNestX/.github) Discussions or PRs |
 
 ## Pull request checklist
 

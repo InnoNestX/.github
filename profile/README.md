@@ -4,7 +4,6 @@
 
 [![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](https://github.com/InnoNestX/.github/blob/main/LICENSE)
 [![Follow](https://img.shields.io/github/followers/XuXuClassMate?style=flat-square&label=Follow)](https://github.com/XuXuClassMate)
-[![Sponsor](https://img.shields.io/badge/Sponsor-♥-ff69b4?style=flat-square)](https://github.com/sponsors/InnoNestX)
 [![Discussions](https://img.shields.io/badge/Discussions-Welcome-blue?style=flat-square)](https://github.com/InnoNestX/.github/discussions)
 
 <p align="center">
@@ -77,9 +76,8 @@ Per-project issues and PRs live in each repository. Org-wide conversation stays 
 
 If these projects help you:
 
-- **[GitHub Sponsors](https://github.com/sponsors/InnoNestX)** — ongoing support
-- **[Buy Me a Coffee](https://www.buymeacoffee.com/xuxuclassmate)** — one-time tip
-- Star repos, share them, or open issues with real usage feedback
+- Star the repos and share them
+- Open issues with real usage feedback
 
 ---
 
